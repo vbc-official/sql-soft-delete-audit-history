@@ -1,0 +1,17 @@
+{
+  "name": "sql-soft-delete-audit-history",
+  "displayName": "Designing Safe Soft Deletes, Unique Constraints, and Audit Triggers (Thiết kế Soft Delete An toàn, Ràng buộc Duy nhất và Audit Triggers)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-soft-delete-audit-history",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing Safe Soft Deletes, Unique Constraints, and Audit Triggers | Thiết kế Soft Delete An toàn, Ràng buộc Duy nhất và Audit Triggers - Triển khai xóa mềm soft delete không làm hỏng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-soft-delete-audit-history (Thiết kế Soft Delete An toàn, Ràng buộc Duy nhất và Audit Triggers) to my current task",
+    "Validate inputs and checklist for sql-soft-delete-audit-history"
+  ]
+}
